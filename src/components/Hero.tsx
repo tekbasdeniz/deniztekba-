@@ -185,7 +185,7 @@ export default function Hero() {
                 style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', justifyContent: 'center' }}
               >
                 <a
-                  href="https://calendar.app.google/hjAXB9fuz4cwxXfe7"
+                  href="https://calendar.app.google/7PxGKBLEwroNzWcK9"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="super-button"

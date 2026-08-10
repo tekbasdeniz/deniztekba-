@@ -39,7 +39,7 @@ export default function ContactSection() {
             {t.contact.slogan}
           </p>
           <a
-            href="https://calendar.app.google/hjAXB9fuz4cwxXfe7"
+            href="https://calendar.app.google/7PxGKBLEwroNzWcK9"
             target="_blank"
             rel="noopener noreferrer"
             className="btn-primary"
