@@ -92,6 +92,9 @@ export default function AboutPage() {
                   <a href="https://www.researchgate.net/profile/Deniz-Tekbas" style={{ textDecoration: 'underline' }}>
                     ResearchGate
                   </a>
+                  <a href="https://www.linkedin.com/in/deniz-tekbas/" style={{ textDecoration: 'underline' }}>
+                    LinkedIn
+                  </a>
                 </p>
                 <p style={paragraphStyle}>{t.about.conclusion}</p>
               </div>
