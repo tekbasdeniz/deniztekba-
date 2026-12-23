@@ -9,12 +9,12 @@ import { motion } from 'framer-motion';
 const orcidId = '0009-0004-6200-4231';
 const paragraphStyle = { fontSize: '1.1rem', lineHeight: 1.8, color: 'var(--secondary)', marginBottom: '1.5rem' };
 const companyLinks = new Map([
-  ['ThumbsAd', 'https://www.thumbsad.com/'],
-  ['TruOpt.ai', 'https://www.truopt.ai/'],
+  ['ThumbsAd', { tr: 'https://www.thumbsad.com/', en: 'https://www.thumbsad.com/en' }],
+  ['TruOpt.ai', { tr: 'https://www.truopt.ai/tr', en: 'https://www.truopt.ai/' }],
 ]);
 
 export default function AboutPage() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <>
@@ -55,7 +55,7 @@ export default function AboutPage() {
                     const parts = paragraph.split('**\n');
                     const title = parts[0].replace('**', '');
                     const content = parts[1];
-                    const companyHref = companyLinks.get(title);
+                    const companyHref = companyLinks.get(title)?.[lang];
                     return (
                       <div key={index} style={{ marginBottom: '1.5rem', clear: 'none' }}>
                         <h3 style={{ fontSize: '1.3rem', fontWeight: 600, color: 'var(--foreground)', marginBottom: '0.5rem' }}>
