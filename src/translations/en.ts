@@ -43,10 +43,10 @@ export const en = {
       '**Consulting & Advisory**\nShe supports leadership teams and organizations in designing AI-driven growth strategies, go-to-market structures, performance systems, and decision infrastructures that create measurable and long-term business growth.',
       '**ThumbsAd**\nAs the founder of ThumbsAd, she leads advanced digital growth projects that combine strategic planning, AI-enabled systems, and execution. ThumbsAd focuses on building scalable marketing architectures and technology-driven growth models for ambitious brands and enterprises.',
       '**TruOpt.ai**\nShe is also the creator of TruOpt.ai, an evolving AI-powered SaaS platform designed to optimize digital advertising performance through recommendation systems, decision support layers, and scalable campaign optimization frameworks.',
-      'Rather than isolated tactics, her approach focuses on building long-term systems that improve decision quality, operational clarity, and business efficiency.',
-      'Beyond consulting, she contributes to academic and innovation ecosystems through mentorship, lectures, strategic advisory roles, and collaborations with universities, corporate programs, and global platforms.',
-      'Her work reflects a simple principle: strong growth is created through clarity, structure, and intelligent systems.'
-    ]
+      'Rather than isolated tactics, her approach focuses on building long-term systems that improve decision quality, operational clarity, and business efficiency.'
+    ],
+    academicContributions: 'Beyond consulting, she contributes to academic and innovation ecosystems through mentorship, lectures, strategic advisory roles, and collaborations with universities, corporate programs, and global platforms.',
+    conclusion: 'Her work reflects a simple principle: strong growth is created through clarity, structure, and intelligent systems.'
   },
   mentorship: {
     title: 'Consulting',

@@ -43,10 +43,10 @@ export const tr = {
       '**Consulting & Advisory**\nLiderlik ekiplerine ve organizasyonlara; yapay zeka destekli büyüme stratejileri, go-to-market yapıları, performans sistemleri ve karar altyapıları tasarlama konusunda destek verir. Amaç, ölçülebilir ve uzun vadeli iş büyümesi yaratan sistemler kurmaktır.',
       '**ThumbsAd**\nThumbsAd’in kurucusu olarak; stratejik planlama, yapay zeka destekli sistemler ve uygulamayı bir araya getiren ileri düzey dijital büyüme projelerine liderlik eder. ThumbsAd, markalar ve kurumlar için ölçeklenebilir pazarlama mimarileri ve teknoloji odaklı büyüme modelleri geliştirmeye odaklanır.',
       '**TruOpt.ai**\nAynı zamanda TruOpt.ai’nin yaratıcıdır. TruOpt.ai; öneri sistemleri, karar destek katmanları ve ölçeklenebilir kampanya optimizasyon framework’leri ile dijital reklam performansını geliştirmek üzere tasarlanmış yapay zeka destekli bir SaaS platformudur.',
-      'Tek seferlik taktikler yerine; karar kalitesini artıran, operasyonel netlik sağlayan ve iş verimliliğini güçlendiren uzun vadeli sistemler kurmayı esas alır.',
-      'Danışmanlığın ötesinde; mentorluk, dersler, stratejik danışmanlık ve konuşmacılık yoluyla üniversiteler, kurumsal programlar ve global platformlar arasında akademik ve inovasyon ekosistemlerine katkı sunar.',
-      'Çalışmalarının temel yaklaşımı nettir: güçlü büyüme; netlik, yapı ve akıllı sistemlerle inşa edilir.'
-    ]
+      'Tek seferlik taktikler yerine; karar kalitesini artıran, operasyonel netlik sağlayan ve iş verimliliğini güçlendiren uzun vadeli sistemler kurmayı esas alır.'
+    ],
+    academicContributions: 'Danışmanlığın ötesinde; mentorluk, dersler, stratejik danışmanlık ve konuşmacılık yoluyla üniversiteler, kurumsal programlar ve global platformlar arasında akademik ve inovasyon ekosistemlerine katkı sunar.',
+    conclusion: 'Çalışmalarının temel yaklaşımı nettir: güçlü büyüme; netlik, yapı ve akıllı sistemlerle inşa edilir.'
   },
   mentorship: {
     title: 'Danışmanlık',

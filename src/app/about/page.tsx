@@ -6,6 +6,9 @@ import { useLanguage } from '@/context/LanguageContext';
 import ContactSection from '@/components/ContactSection';
 import { motion } from 'framer-motion';
 
+const orcidId = '0009-0004-6200-4231';
+const paragraphStyle = { fontSize: '1.1rem', lineHeight: 1.8, color: 'var(--secondary)', marginBottom: '1.5rem' };
+
 export default function AboutPage() {
   const { t } = useLanguage();
 
@@ -66,11 +69,18 @@ export default function AboutPage() {
                   }
 
                   return (
-                    <p key={index} style={{ fontSize: '1.1rem', lineHeight: 1.8, color: 'var(--secondary)', marginBottom: '1.5rem' }}>
+                    <p key={index} style={paragraphStyle}>
                       {paragraph}
                     </p>
                   );
                 })}
+                <p style={paragraphStyle}>{t.about.academicContributions}</p>
+                <p style={paragraphStyle}>
+                  <a href={`https://orcid.org/${orcidId}`} style={{ textDecoration: 'underline' }}>
+                    ORCID iD · {orcidId}
+                  </a>
+                </p>
+                <p style={paragraphStyle}>{t.about.conclusion}</p>
               </div>
             </div>
           </motion.div>
