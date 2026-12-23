@@ -5,7 +5,7 @@ import { useLanguage } from '@/context/LanguageContext';
 import { motion } from 'framer-motion';
 import { CalendarDays } from 'lucide-react';
 
-export default function ContactSection() {
+export default function ContactSection({ email }: { email?: string }) {
   const { t } = useLanguage();
 
   return (
@@ -55,6 +55,13 @@ export default function ContactSection() {
             <CalendarDays size={20} style={{ marginRight: '0.5rem' }} />
             {t.contact.btn}
           </a>
+          {email && (
+            <p style={{ marginTop: '1rem' }}>
+              <a href={`mailto:${email}`} style={{ textDecoration: 'underline', overflowWrap: 'anywhere' }}>
+                {email}
+              </a>
+            </p>
+          )}
         </motion.div>
       </div>
     </section>

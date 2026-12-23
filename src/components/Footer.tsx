@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { useLanguage } from '@/context/LanguageContext';
+import { contactEmail } from '@/data/siteLinks';
 import { Mail } from 'lucide-react';
 import Link from 'next/link';
 
@@ -37,7 +38,7 @@ export default function Footer() {
                   <circle cx="4" cy="4" r="2"></circle>
                 </svg>
               </a>
-              <a href="mailto:tekbasdeniz@thumbsad.com" style={{ color: '#cbd5e1', opacity: 0.7, transition: 'opacity 0.2s' }} onMouseOver={(e) => e.currentTarget.style.opacity = '1'} onMouseOut={(e) => e.currentTarget.style.opacity = '0.7'}>
+              <a href={`mailto:${contactEmail}`} style={{ color: '#cbd5e1', opacity: 0.7, transition: 'opacity 0.2s' }} onMouseOver={(e) => e.currentTarget.style.opacity = '1'} onMouseOut={(e) => e.currentTarget.style.opacity = '0.7'}>
                 <Mail size={22} />
               </a>
             </div>

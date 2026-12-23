@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/context/LanguageContext';
+import { companyLinks } from '@/data/siteLinks';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Globe, Menu, X } from 'lucide-react';
 
@@ -14,8 +15,8 @@ export default function Navbar() {
     { name: t.nav.about, href: '/about' },
     { name: t.nav.news, href: '/news' },
     { name: t.nav.mentorship, href: '/consulting' },
-    { name: t.nav.thumbsAd, href: 'https://thumbsad.com', external: true },
-    { name: t.nav.truOpt, href: 'https://truopt.ai', external: true },
+    { name: t.nav.thumbsAd, href: companyLinks.thumbsAd[lang], external: true },
+    { name: t.nav.truOpt, href: companyLinks.truOpt[lang], external: true },
     { name: t.nav.contact, href: '#contact' },
   ];
 
