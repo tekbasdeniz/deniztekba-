@@ -85,9 +85,12 @@ export default function AboutPage() {
                   );
                 })}
                 <p style={paragraphStyle}>{t.about.academicContributions}</p>
-                <p style={paragraphStyle}>
+                <p style={{ ...paragraphStyle, display: 'flex', flexWrap: 'wrap', gap: '0.25rem 1rem' }}>
                   <a href={`https://orcid.org/${orcidId}`} style={{ textDecoration: 'underline' }}>
                     ORCID iD · {orcidId}
+                  </a>
+                  <a href="https://www.researchgate.net/profile/Deniz-Tekbas" style={{ textDecoration: 'underline' }}>
+                    ResearchGate
                   </a>
                 </p>
                 <p style={paragraphStyle}>{t.about.conclusion}</p>
